@@ -16,10 +16,10 @@
 
 I build production systems across web, mobile, and infrastructure — then document what went wrong and why. Self-taught: no bootcamp, no finished CS degree. I built things until they worked at scale, then built harder things. That pattern is still how I operate.
 
-- 🛠️ **Full-stack + infra ownership** — empty repo → production, solo, across web · iOS · Android · TV · self-hosted
-- 📦 **Solo at team scale** — a 9-platform Nx TypeScript monorepo (~972K LOC), a live SaaS in 41 days, a hotel platform deployed to a real property
-- 🧱 **Infrastructure as a product** — ~20M emails self-hosted across 12 domains, 116-container dev mesh, ~₹8.9 L/yr of SaaS spend eliminated
-- 🤖 **AI-native tooling** — 10 custom MCP servers (~280 tools), local inference mesh, RAG pipelines
+- 🧱 **Self-hosted at home-server scale** — 116-container single-compose platform, Tailscale mesh across **ARM64 + x86_64**, self-hosted **Nextcloud**, **Mailcow**, and a local AI mesh — the same shape umbrelOS gives end-users, hand-rolled
+- 🦀 **Rust systems tooling** — [DocSee](https://github.com/Xczer/docsee-gui), a cross-platform Docker manager: 153 backend commands, **8 MB binary vs Docker Desktop's 2 GB**, ~50 MB RAM, P95 < 50ms
+- 📦 **Solo at team scale** — a 9-surface Nx TypeScript monorepo (~972K LOC, 152 commits across 104 sprints), a live SaaS shipped in 41 days, a hotel PMS deployed to a real operating property
+- 🤖 **AI-native tooling** — 10 custom MCP servers (~280 tools), local inference mesh (Flux/Whisper/Kokoro), RAG pipelines on pgvector + Qdrant
 - 🌏 Kota, Rajasthan, India · IST · **open to senior remote roles**
 
 > *"My laptop is my sword. Every system I architect, every line of Rust I write — it's how I fight my battles."*
@@ -30,11 +30,11 @@ I build production systems across web, mobile, and infrastructure — then docum
 
 | Project | What it is | Scale |
 |---|---|---|
-| **[DocSee — GUI](https://github.com/Xczer/docsee-gui)** · **[TUI](https://github.com/Xczer/docsee-tui)** | Cross-platform Docker manager in Rust — Tauri + SvelteKit GUI and a Ratatui TUI | 56K LOC · 8 MB binary vs 2 GB · ~50 MB RAM · P95 < 50ms |
-| **[Prachyam Sangam ↗](https://dharmicdev.in/projects/prachyam-sangam)** | 9-platform OTT monorepo (web, iOS, Android, Apple TV, Android TV, Roku, Tizen, webOS, Tauri admin) — architected & built solo | 21 packages · ~972K LOC · 104 sprint-tagged commits |
+| **[Self-Hosted Infra ↗](https://dharmicdev.in/projects/prachyam-infra)** | A hand-built umbrelOS-shaped stack — Mailcow + listmonk, Nextcloud, Tailscale mesh, local AI, Caddy DNS-01 wildcard TLS, for a 22-person studio | 116 containers · 12 SPF/DKIM/DMARC domains · ~20M emails delivered · ~₹8.9 L/yr SaaS eliminated |
+| **[DocSee — GUI](https://github.com/Xczer/docsee-gui)** · **[TUI](https://github.com/Xczer/docsee-tui)** | Cross-platform Docker manager in Rust — Tauri + SvelteKit GUI and a Ratatui TUI | 56K LOC · 153 Rust commands · 8 MB binary vs 2 GB · ~50 MB RAM · P95 < 50ms |
+| **[Prachyam Sangam ↗](https://dharmicdev.in/projects/prachyam-sangam)** | 9-surface OTT monorepo (web, iOS, Android, Apple TV, Android TV, Tizen, webOS, Tauri admin, docs) — architected & built solo to MVP | 21 shared packages · ~972K LOC · 152 commits / 104 sprints · zero TS errors from sprint 75 |
 | **[HeyBeautiful ↗](https://heybeautiful.one)** | Personalised micro-site SaaS — real-time presence, 13 Claude endpoints, Stripe — live in production | Empty repo → live in 41 days · 207/207 roadmap · ~44K LOC |
-| **[Hotel Elegent ↗](https://dharmicdev.in/projects/hotel-elegent)** | White-label hotel PMS deployed to a real operating property — XState booking FSM, 3 payment gateways | ~134K LOC · 46-table schema · 111/111 Playwright E2E |
-| **[Self-Hosted Infra ↗](https://dharmicdev.in/projects/prachyam-infra)** | Mailcow + Nextcloud + Tailscale mesh + local AI for a 22-person studio | ~20M emails · 12 domains · 6 VPS · ~₹8.9 L/yr eliminated |
+| **[Hotel Elegent ↗](https://dharmicdev.in/projects/hotel-elegent)** | White-label hotel PMS — XState booking FSM, 3 payment gateways — deployed to one operating property (private URL) | ~134K LOC · 46-table schema · 111/111 Playwright E2E |
 
 More — including Karmpath, the MCP server suite, and ~50 case studies with deep-dives — at **[dharmicdev.in](https://dharmicdev.in)**.
 
